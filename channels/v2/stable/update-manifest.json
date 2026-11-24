@@ -34,7 +34,7 @@
     ]
   },
   "releasePageUrl": "https://github.com/ElderLich/MDPro4-Workshop",
-  "message": "Small update steps start at 1.0.4. Original baselines (Windows/Android 1.0.0; Linux/macOS 1.0.2) retain their direct patch to 1.0.6. Other intermediate installations below 1.0.4 require a full installation; see the Workshop guide. Reopen MDPro4 and check again after each staged update.",
+  "message": "Adjacent updates start at 1.0.4. Windows and Android 1.0.0 and Linux and macOS 1.0.2 can use the cumulative update offered for their original installation. Other intermediate versions below 1.0.4 require a full installation. See the Workshop guide. After a staged update, reopen MDPro4 and check for the next step.",
   "platformVersions": {
     "windows": "1.0.8",
     "android": "1.0.8",
