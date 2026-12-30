@@ -1,56 +1,101 @@
 <p align="center">
-  <img src="assets/workshop-banner.svg" alt="MDPro4 Workshop — installation, updates and version 1.0.9" width="1200">
+  <img src="assets/workshop-banner.svg" alt="MDPro4 Workshop — installation, updates and version 1.1.0" width="1200">
 </p>
 
 <p align="center">
-  <a href="#get-started">Install MDPro4</a> · <a href="#update-your-game">Update your game</a> ·
-  <a href="#new-in-109">New in 1.0.9</a> · <a href="#get-help">Get help</a>
+  <a href="#get-started">First installation</a> · <a href="#update-your-game">Update your game</a> ·
+  <a href="#new-in-110">What’s new</a> · <a href="#optional-packs">Optional packs</a> · <a href="#get-help">Get help</a>
 </p>
 
-**Current release · 1.0.9**
-
-## New in 1.0.9
-
-- **Rush Duel and Progression Series.** Browse 476 Rush Duel products with English pack names, card lists and covers. Start a 27-booster Rush series, or play the new Immortal Phoenix and Beyond the Brave tracks.
-- **Solo Gates.** Link Evolution gates let you choose the first player, starting LP and opening hand size. Guided practices now deal both opening hands on Android, Linux and macOS.
-- **Online duels.** Evolution adds Genesys ranked matchmaking and Maximum Summon controls in Rush rooms. Reconnecting restores the turn number in both the duel log and the saved replay.
-- **Artwork and voices.** The manga versions of Dark Magician, Red-Eyes Black Dragon and Blue-Eyes White Dragon have their own summon cut-ins. The English, Japanese and Korean Duel Links voice packs gain 3,195 recordings.
-
-The in-game updater offers 1.0.9 on Windows, Android, Linux and macOS. [Read the full 1.0.9 release notes](https://github.com/ElderLich/MDPro4-Workshop/releases/tag/v1.0.9).
+**MDPro4 1.1.0** is rolling out. The update from **1.0.9** is live on Windows, Linux and macOS. Android players can keep playing 1.0.9 until the new update appears in the game.
 
 ## Get started
 
-Get the **complete installation set** for your platform from the [Requiem community](https://discord.gg/xh8jUCN9uq). Keep the installer and all its parts together.
+Get the **complete installation set** for your platform from the [Requiem community](https://discord.gg/xh8jUCN9uq). On desktop, keep all parts together and keep the original filenames. On Linux and macOS, include `installer-manifest.json`. Leave the payload parts intact and extract only the installer ZIP on Linux and macOS.
 
 | Platform | First installation |
 | --- | --- |
-| Windows | Run the setup EXE with every payload part in the same folder. |
-| Android | Follow the APK-part instructions supplied with the full set, then open the game and let resource preparation finish. |
-| Linux and macOS | Run your platform's setup wizard with all of its payload parts alongside it. |
+| Windows | Run the setup EXE and choose an empty folder for the game. |
+| Android | Install Part 1, open MDPro4 and wait for it to finish. Exit the game, install the next part and open it again. Repeat in order without uninstalling the app. |
+| Linux | Extract the installer ZIP alongside the other parts. Open `Install MDPro4.sh` and choose **Run as a program** if prompted. |
+| macOS | Extract the installer ZIP alongside the other parts. Open `MDPro4 Setup.app` or the supplied `Install MDPro4.command` launcher. |
+
+If you're reinstalling, back up your decks, replays, settings and custom files first. Keep the backup until you've checked the new installation.
 
 ## Update your game
 
-Open MDPro4, check for updates, and accept the package offered for your installed version. If you have 1.0.8, the updater takes you directly to 1.0.9.
+Open MDPro4 and check for updates. On desktop, let the game close and the updater take over. For Android, wait until the game offers both the update and the matching APK.
 
-| Download from 1.0.8 | Total download | Files |
+| From 1.0.9 | Download size | Files |
 | --- | ---: | --- |
-| Windows | 1.28 GB | 3 patch parts |
-| Android | 1.23 GB | 2 resource parts and the matching APK |
-| Linux | 1.20 GB | 3 patch parts |
-| macOS | 1.15 GB | 3 patch parts |
+| Windows | 13.46 GB | 26 patch parts |
+| Android | 7.43 GB | Pending · 13 resource parts and the matching APK |
+| Linux | 10.87 GB | 21 patch parts |
+| macOS | 11.11 GB | 21 patch parts |
 
 ### Updating an older installation
 
-| Your installation | What to expect |
+Back up your decks, replays, settings and custom files. If you have a version older than 1.0.9, plan to use the [complete installation set](#get-started). Keep your backup until you have opened the new game and checked your files.
+
+## New in 1.1.0
+
+- Start playing with a smaller installation. Add or remove [voice packs and cosmetics](#optional-packs) whenever you like.
+- Search the Deck Editor by card ID (CID) to see available alternate and Overframe artwork alongside the card. Your format and card filters still apply.
+- Choose from 106 Solo opponents, including Mikanko and Toon FTK. Finish multiple puzzles in one session and see each result without restarting.
+- Simplified Chinese main menu labels now use a consistent font weight.
+- Enable Summon Chants for 25 more monsters across 29 card printings.
+
+<details>
+<summary>Which monsters got new summon chants?</summary>
+
+- Allied Code Talker @Ignister
+- Armed Dragon Thunder LV10
+- Black-Winged Assault Dragon
+- Blue-Eyes Chaos MAXIMUM Dragon (prerelease)
+- Borrelcode Dragon
+- Borrelshroud Dragon
+- Cosmic Quasar Dragon
+- D/D/D/D Dimensional King Arc Crisis
+- Elemental HERO Shining Neos Wingman
+- Evil HERO Neos Lord
+- Firewall Dragon Singularity (both printings)
+- Gandora-G the Dragon of Destruction
+- Magician of Dark Chaos - Black Chaos (both printings)
+- Master of Chaos
+- Number C32: Shark Drake LeVeiss
+- Number C62: Neo Galaxy-Eyes Prime Photon Dragon
+- Number F0: Utopic Future Zexal
+- Odd-Eyes Arcray Dragon (both printings)
+- Odd-Eyes Pendulumgraph Dragon
+- Red-Eyes Black Dragon Exceed (both printings)
+- Shooting Majestic Star Dragon
+- The Crimson King
+- The Unstoppable Exodia Incarnate
+- Ultimate Dragonic Utopia Ray
+- Yubel - The Loving Defender Forever
+
+</details>
+
+### Optional packs
+
+The base game leaves out all eight packs, saving about 16.2 GB on desktop and 15.8 GB on Android. Regular music and sound effects stay in the game.
+
+| Choose separately | Packs |
 | --- | --- |
-| Windows or Android 1.0.0, Linux or macOS 1.0.2 | Take the cumulative update to 1.0.7, reopen the game, and check again for the remaining updates to 1.0.9. |
-| Any platform from 1.0.4 through 1.0.7 | Windows downloads an offered chain together and hands it to the installer once. On Android, Linux and macOS, reopen the game and check again after each step. |
-| An intermediate version below 1.0.4 outside the baselines above | Use the complete installation set. Keep your decks, replays and settings when reinstalling. |
+| Character voices | English, Japanese, Korean |
+| Cut-ins | GO RUSH, Duel Links |
+| Mates | Duel Links, Cross Duel |
+| Duel fields | Duel Links |
 
-**Android.** Use the APK paired with the resources offered in game. [Get the 1.0.9 application update](https://github.com/ElderLich/MDPro4-Workshop/releases/tag/v1.0.9). If an older update is already pending, finish it with the APK for that step, such as the [1.0.8 APK](https://github.com/ElderLich/MDPro4-Workshop/releases/tag/v1.0.8), [1.0.7 APK](https://github.com/ElderLich/MDPro4-Workshop/releases/tag/v1.0.7) or [1.0.6 APK](https://github.com/ElderLich/MDPro4-Workshop/releases/tag/v1.0.6), then reopen the game and check again. Install over the existing app and keep its data intact.
+Open **Settings → Expansions → Resource Packs**. Use **Open Duel Vault** to [compare sizes by platform](https://updates.elderlich.com/duel-vault/index.html). Choose **Download**, check the space required and confirm. Stay on the page until installation starts. If you return to a completed download, choose **Install**.
 
-**Linux.** If the original 1.0.6 player fails during the disk-space check, install the full 1.0.2 baseline in a fresh folder and use its cumulative update. Keep the old folder until you have moved your personal files.
+- On **desktop**, MDPro4 verifies the download, closes for installation and restarts automatically.
+- On **Android**, keep MDPro4 open while it installs the pack, then reopen it when it closes.
+
+To free space, choose **Uninstall** for an installed pack. Back up any custom replacements that use official filenames first, as those files will be removed too. Reopen MDPro4 after removal. Updates will skip that pack until you reinstall it.
 
 ## Get help
 
-For an installation problem, include your platform, installed version, the failing step and the exact message. Android builds with shareable logs save them in `Downloads/MDPro4`. [Community support](https://discord.gg/xh8jUCN9uq) · [Report a broken Workshop download](https://github.com/ElderLich/MDPro4-Workshop/issues) · [Update delivery guide](docs/delivery.md)
+Include your platform, installed version, the step that failed and the exact message. Android builds with shareable logs save them in `Downloads/MDPro4`. Check screenshots and logs for personal information before sharing.
+
+[Community support](https://discord.gg/xh8jUCN9uq) · [Report a broken Workshop download](https://github.com/ElderLich/MDPro4-Workshop/issues) · [Update delivery guide](docs/delivery.md)
