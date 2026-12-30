@@ -7,7 +7,7 @@
   <a href="#new-in-110">What’s new</a> · <a href="#optional-packs">Optional packs</a> · <a href="#get-help">Get help</a>
 </p>
 
-**MDPro4 1.1.0** is rolling out. The update from **1.0.9** is live on Windows, Linux and macOS. Android players can keep playing 1.0.9 until the new update appears in the game.
+**[MDPro4 1.1.0](#new-in-110)** is available for Windows, Android, Linux and macOS. On **1.0.9**, [update in place](#update-your-game). For [older installations](#updating-an-older-installation), back up your files and use the full set.
 
 ## Get started
 
@@ -24,20 +24,24 @@ If you're reinstalling, back up your decks, replays, settings and custom files f
 
 ## Update your game
 
-Open MDPro4 and check for updates. On desktop, let the game close and the updater take over. For Android, wait until the game offers both the update and the matching APK.
+Open MDPro4, check for updates and accept the download offered for your installation. From **1.0.9**, the next step takes you directly to **1.1.0**. On desktop, let the game close and the updater take over. On Android, follow the prompts for the matching APK.
 
 | From 1.0.9 | Download size | Files |
 | --- | ---: | --- |
 | Windows | 13.46 GB | 26 patch parts |
-| Android | 7.43 GB | Pending · 13 resource parts and the matching APK |
+| Android | 7.43 GB | 13 resource parts and the matching APK |
 | Linux | 10.87 GB | 21 patch parts |
 | macOS | 11.11 GB | 21 patch parts |
 
 ### Updating an older installation
 
-Back up your decks, replays, settings and custom files. If you have a version older than 1.0.9, plan to use the [complete installation set](#get-started). Keep your backup until you have opened the new game and checked your files.
+Use the in-game update from **1.0.9**. If your version is **older than 1.0.9**, back up your decks, replays, settings and custom files, then use the [complete installation set](#get-started). Keep your backup until you have opened the new game and checked your files. Earlier versions no longer have an automatic upgrade path.
+
+On Android, the [1.1.0 update APK](https://github.com/ElderLich/MDPro4-Workshop/releases/tag/v1.1.0) goes with the update from 1.0.9. Accept the matching resources in the game and install the APK over the existing app to preserve your data. A first installation needs the complete set of numbered APKs.
 
 ## New in 1.1.0
+
+[Read the full 1.1.0 release notes](https://github.com/ElderLich/MDPro4-Workshop/releases/tag/v1.1.0).
 
 - Start playing with a smaller installation. Add or remove [voice packs and cosmetics](#optional-packs) whenever you like.
 - Search the Deck Editor by card ID (CID) to see available alternate and Overframe artwork alongside the card. Your format and card filters still apply.
