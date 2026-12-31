@@ -33,6 +33,6 @@
   },
   "releasePageUrl": "https://github.com/ElderLich/MDPro4-Workshop",
   "downloads": [],
-  "message": "This version needs a full installation. Back up your decks, replays, settings and custom files. Get the complete MDPro4 1.1.0 installation from the Workshop guide.",
-  "notes": "Keep the old installation until you have checked your saved files."
+  "message": "If the main menu shows v1.1.0, you're up to date. No reinstall is needed.",
+  "notes": "From 1.0.9, use the in-game update. Only versions older than 1.0.9 need a full installation. Back up your decks, replays, settings and custom files first, then follow the Workshop guide."
 }
